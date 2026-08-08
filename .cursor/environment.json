@@ -1,0 +1,17 @@
+{
+  "name": "Streaming Partner",
+  "install": "npm ci",
+  "terminals": [
+    {
+      "name": "dev-server",
+      "command": "npm run dev",
+      "description": "Streaming Partner dev server (auto-reload) on http://localhost:3000"
+    }
+  ],
+  "ports": [
+    {
+      "name": "dashboard",
+      "port": 3000
+    }
+  ]
+}
