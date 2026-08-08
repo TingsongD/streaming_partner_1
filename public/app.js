@@ -83,6 +83,7 @@ document.getElementById("add-form").addEventListener("submit", async (event) => 
     });
     form.reset();
     form.viewers.value = "0";
+    form.live.checked = false;
     await refreshAll();
   } catch (err) {
     errorEl.textContent = err.message;
